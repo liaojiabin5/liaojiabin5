@@ -1,6 +1,9 @@
-# liaojiabin5
+# 👋 Hi, I'm liaojiabin5
 
-这是 `liaojiabin5` 的 GitHub Pages 个人主页仓库，访问地址：https://liaojiabin5.github.io
+欢迎来到我的 GitHub 主页！
 
-- 修改 `index.html` 即可自定义主页内容，推送到 `main` 分支后会自动重新发布。
-- 其他项目见 [hello-github](https://github.com/liaojiabin5/hello-github)。
+- 🌐 个人主页：[liaojiabin5.github.io](https://liaojiabin5.github.io)
+- 🚀 练手仓库：[hello-github](https://github.com/liaojiabin5/hello-github)
+- 💻 本机已配置 SSH 与 Git 常用别名，可直接通过 SSH 克隆我的仓库
+
+> 编辑本文件即可自定义你的 GitHub 个人资料展示内容。
